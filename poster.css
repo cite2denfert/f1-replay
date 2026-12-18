@@ -1,0 +1,12 @@
+/* 포스터 느낌의 디자인. style.css 위에 덧입혀요. 바탕은 비워서 대시보드의 배경 그림이 비쳐요 */
+:root { --ink: #fff; --sub: #b1b5bb; --on: rgba(255, 255, 255, .18); --slant: -14deg; }
+html, body { background: transparent; font-family: 'Bahnschrift SemiCondensed', Bahnschrift, 'Segoe UI', sans-serif; font-size: 14px; }
+#msg { background: #0e1013; }
+#now { font-size: 20px; font-weight: 700; font-style: italic; }
+#play { border-radius: 0; width: 42px; height: 30px; transform: skewX(var(--slant)); background: #e9ebee; color: #0d0f12; }
+#play svg { transform: skewX(14deg); }
+#lap { min-width: 104px; }
+#lap b { font-size: 28px; font-weight: 700; font-style: italic; }
+#speed button { border-radius: 0; transform: skewX(var(--slant)); }
+#speed button[aria-pressed=true] { background: #fff; color: #0d0f12; font-weight: 700; }
+#tip { border-radius: 0; }

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<!-- poster.html과 같은 리플레이를 태블로 확장 프로그램 없이 보통 웹페이지로 열어요. embed.html?round=4&driver=Hamilton -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Race replay</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="poster.css">
+  <!-- 웹페이지로 띄우면 바탕이 비치지 않아요. 대시보드 배경에서 이 칸의 자리(376, 140, 636 x 420)를 똑같이 그려요 -->
+  <style>html { background: #060708 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='376 140 636 420' preserveAspectRatio='none'%3E%3Cdefs%3E%3CradialGradient id='g' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='1' gradientTransform='translate(260 980) rotate(-24) scale(1500 860)'%3E%3Cstop offset='0' stop-color='%23747981'/%3E%3Cstop offset='.3' stop-color='%2350555d'/%3E%3Cstop offset='.62' stop-color='%23282b31'/%3E%3Cstop offset='1' stop-color='%23060708'/%3E%3C/radialGradient%3E%3ClinearGradient id='p' x1='0' y1='0' x2='.25' y2='1'%3E%3Cstop offset='0' stop-color='%23fff' stop-opacity='.15'/%3E%3Cstop offset='.45' stop-color='%23fff' stop-opacity='.07'/%3E%3Cstop offset='1' stop-color='%23fff' stop-opacity='.09'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='1600' height='900' fill='url(%23g)'/%3E%3Crect x='368' y='104' width='652' height='462' fill='%2308090b' fill-opacity='.5'/%3E%3Crect x='368' y='104' width='652' height='462' fill='url(%23p)'/%3E%3C/svg%3E") 0 0 / 100% 100% no-repeat; }</style>
+  <script>window.LOOK = { font: "'Bahnschrift SemiCondensed', Bahnschrift, 'Segoe UI', sans-serif", bg: '#0e1013', sub: '#b1b5bb', land: { ground: '#16181c', green: '#1d2422', water: '#26313e', street: '#282b31', road: '#3d4148', building: '#2e3238' } };</script>
+</head>
+<body>
+  <p id="msg">Loading</p>
+  <div id="page">
+    <div id="head"><span id="now"></span><small>Map © OpenStreetMap contributors</small></div>
+    <div id="stage"><canvas></canvas></div>
+    <div id="player">
+      <button id="play" aria-label="Play"><svg width="16" height="16" viewBox="0 0 16 16"><path fill="currentColor"/></svg></button>
+      <div id="lap"></div>
+      <div id="seek"><svg width="100%" height="34"></svg><input type="range" min="0" step="1" value="0" aria-label="Race time"></div>
+      <div id="speed"></div>
+    </div>
+  </div>
+  <div id="tip" hidden></div>
+  <script src="embed.js"></script>
+  <script src="select.js"></script>
+  <script src="reader.js"></script>
+  <script src="season.js"></script>
+  <script type="module" src="main.js"></script>
+</body>
+</html>
